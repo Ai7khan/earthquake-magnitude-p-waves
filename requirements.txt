@@ -1,0 +1,9 @@
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+torch==2.14.1
+obspy==1.5.2
+matplotlib==3.10.9
+requests==2.34.2
+seisbench==0.13.0  # only for 08_phasenet_check.py and 09_pn_robustness.py

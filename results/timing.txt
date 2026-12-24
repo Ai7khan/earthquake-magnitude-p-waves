@@ -1,0 +1,4 @@
+milliseconds per record, 300 records, one CPU thread
+      pick  features   mlp   cnn  pick+features+mlp  pick+cnn
+0.50  8.09      1.68  0.32  0.70              10.11      8.80
+0.95  8.41      1.80  0.37  0.77              10.56      9.18

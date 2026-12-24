@@ -1,0 +1,18 @@
+__pycache__/
+# large or rebuilt by the scripts
+data/*
+!data/afad_data.csv
+!data/ko_channels.txt
+!data/picks.csv
+!data/features.csv
+# superseded runs, caches and logs
+results/**/*_quick*
+results/*_before_tauc_fix*
+results/*_cnn_cache*
+results/*_stdout*
+# private notes and course documents
+plan.md
+docs/project_progress_report/
+docs/project_proposal/
+docs/project_presentation_poster/Poster_Speech_and_QA.docx
+docs/project_presentation_poster/COM4573_Sample_Poster_Template*.pptx

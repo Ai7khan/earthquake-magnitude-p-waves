@@ -1,0 +1,13 @@
+variant,model,train,MAE,bias,vs_mixed,low,high
+dist,mlp,mixed,0.1989,-0.1031,0.0,0.0,0.0
+dist,mlp,mixed_small,0.1992,-0.0992,0.0003,-0.0006,0.0011
+dist,mlp,mw_only,0.1976,-0.0887,-0.0012,-0.0027,0.0003
+dist,rf,mixed,0.196,-0.0851,0.0,0.0,0.0
+dist,rf,mixed_small,0.1975,-0.0869,0.0015,0.0004,0.0027
+dist,rf,mw_only,0.1942,-0.0785,-0.0018,-0.0031,-0.0004
+nodist,mlp,mixed,0.2195,-0.1196,0.0,0.0,0.0
+nodist,mlp,mixed_small,0.2241,-0.1258,0.0046,0.0036,0.0057
+nodist,mlp,mw_only,0.2176,-0.1134,-0.0019,-0.0031,-0.0008
+nodist,rf,mixed,0.2189,-0.1069,0.0,0.0,0.0
+nodist,rf,mixed_small,0.22,-0.1082,0.001,-0.0001,0.0021
+nodist,rf,mw_only,0.2165,-0.0979,-0.0024,-0.0038,-0.0012
